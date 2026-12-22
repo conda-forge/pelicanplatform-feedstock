@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pelicanplatform
-  version: "26.0.3"
+  version: "26.0.4"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ recipe:
 
 source:
   - url: https://github.com/PelicanPlatform/pelican/archive/v${{ version }}.tar.gz
-    sha256: 0d7f00c418751ec10f150ec238c4d38a2be12b2effc46fc955f70bed471acc38
+    sha256: 51177bc3180aea9f59c2d8f9363f0fd44ff911b731a992903001bdc1c6253fd4
   - url: https://gitlab.com/cznic/mathutil/-/raw/v1.5.0/LICENSE
     sha256: bfa9bf72a72ca009fd62a8f84fca3dca67e51d93af96352723646599898b6cf5
     file_name: LICENSE-mathutil
